@@ -19,8 +19,8 @@ body{background:var(--bg)}
 .hero h2,.hero .eyebrow,.item-type,.project-label,.section-heading .eyebrow span:first-child{color:var(--accent)}
 .hero-intro,.about-details,.item-description,.item-place,.project-card>p:not(.project-label),.footer,.social-row,.nav-links,.skills-title p:last-child,.skill-list span,.project-tags span{color:var(--muted)}
 .hero-art{height:430px}
-.profile-card.profile-photo-card{width:350px;height:430px;transform:none;align-items:flex-end}
-.profile-photo{width:350px;max-width:none;filter:drop-shadow(0 24px 28px rgba(23,35,53,.16))}
+.profile-card.profile-photo-card{width:350px;height:350px;transform:none;align-items:flex-end;border-radius:50%;overflow:hidden;background:#e8edda;border:8px solid rgba(255,255,255,.78);box-shadow:0 20px 50px rgba(23,35,53,.12)}
+.profile-photo{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 20%;filter:drop-shadow(0 12px 16px rgba(23,35,53,.12))}
 .card-spark{color:var(--accent);background:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);box-shadow:0 8px 24px rgba(23,35,53,.08)}
 .orbit{border-color:rgba(111,145,35,.24)}
 .float-chip{background:rgba(255,255,255,.94);color:var(--text);box-shadow:0 12px 30px rgba(23,35,53,.10)}
@@ -49,8 +49,8 @@ body{background:var(--bg)}
 
 @media(max-width:650px){
   .hero-art{height:310px;margin-bottom:-30px}
-  .profile-card.profile-photo-card{width:280px;height:310px}
-  .profile-photo{width:280px}
+  .profile-card.profile-photo-card{width:280px;height:280px}
+  .profile-photo{width:100%;height:100%}
   .chip-top{top:20px;right:-2%}
   .chip-bottom{bottom:22px;left:-2%}
   .nav-links{background:var(--bg)}
