@@ -11,6 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <style>.hero h1 .full-name{display:block;font-size:clamp(32px,4.2vw,56px);line-height:1.22;letter-spacing:-.045em}.hero .hero-intro{max-width:570px}.experience-points{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}.experience-points li{position:relative;padding-inline-start:18px;color:var(--muted);font-size:13px;line-height:1.75}.experience-points li::before{content:"";position:absolute;inset-inline-start:2px;top:.72em;width:5px;height:5px;background:var(--accent);border-radius:50%}.skill-list span{line-height:1.6}.language-list{display:flex;flex-wrap:wrap;gap:10px}.language-list span{font-size:12px;border:1px solid var(--line);padding:7px 12px;color:var(--muted)}@media(max-width:650px){.hero h1 .full-name{font-size:clamp(29px,8vw,42px)}}@media print{.hero h1 .full-name{font-size:32pt}.experience-points{gap:4px}.experience-points li{font-size:10pt}}</style>
+  <style>
+    .profile-photo-card{padding:0;overflow:hidden;background:#152239}
+    .profile-photo-card::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(16,26,45,.88))}
+    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 27%}
+    .profile-photo-card .profile-caption{position:absolute;z-index:1;bottom:20px;inset-inline-start:20px;color:#fff}
+    .profile-photo-card .profile-caption strong{font-family:var(--sans);font-size:16px}
+    .profile-photo-card .card-spark{z-index:1;color:#fff}
+  </style>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -45,9 +53,9 @@
           <a href="mailto:elgailialamin@gmail.com">elgailialamin@gmail.com <span>↗</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
+      <div class="hero-art">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="profile-card"><div class="profile-monogram">E<span>.</span></div><div class="profile-caption"><span data-ar="مهندس اتصالات وشبكات" data-en="TELECOM & NETWORK ENGINEER">مهندس اتصالات وشبكات</span><strong>Elgaili Mubarak</strong></div><span class="card-spark">✳</span></div>
+        <div class="profile-card profile-photo-card"><img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Elgaili Mubarak Abdallah Mohamed Elamin"><div class="profile-caption"><span data-ar="مهندس اتصالات وشبكات" data-en="TELECOM & NETWORK ENGINEER">مهندس اتصالات وشبكات</span><strong>Elgaili Mubarak</strong></div><span class="card-spark">✳</span></div>
         <span class="float-chip chip-top" data-ar="أكثر من 6 سنوات خبرة" data-en="6+ YEARS EXPERIENCE">أكثر من 6 سنوات خبرة</span>
         <span class="float-chip chip-bottom" data-ar="الألياف والشبكات" data-en="FIBER & NETWORKS">الألياف والشبكات</span>
         <span class="art-cross">+</span>
