@@ -16,7 +16,6 @@ function setLanguage(language) {
   document.querySelector('.nav-links').setAttribute('aria-label', isEnglish ? 'Main navigation' : 'التنقل الرئيسي');
   document.querySelector('#menu-toggle').setAttribute('aria-label', isEnglish ? 'Open menu' : 'فتح القائمة');
   document.querySelector('.back-top').setAttribute('aria-label', isEnglish ? 'Back to top' : 'العودة إلى الأعلى');
-  localStorage.setItem('cv-language', language);
 }
 
 languageToggle.addEventListener('click', () => {
@@ -36,6 +35,3 @@ nav.querySelectorAll('a').forEach((link) => {
 });
 
 document.querySelector('#print-cv').addEventListener('click', () => window.print());
-
-const savedLanguage = localStorage.getItem('cv-language');
-if (savedLanguage === 'en' || savedLanguage === 'ar') setLanguage(savedLanguage);
